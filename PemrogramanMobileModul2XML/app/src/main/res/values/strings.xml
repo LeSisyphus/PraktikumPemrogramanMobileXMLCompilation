@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PemrogramanMobileModul2XML</string>
+    <string name="title">Calculate Tip</string>
+    <string name="phBill">Bill Amount</string>
+    <string name="phTip">Tip Percentage</string>
+    <string name="roundUp">Round up tip?</string>
+    <string name="result">Tip Amount: </string>
+</resources>
